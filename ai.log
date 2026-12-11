@@ -57,3 +57,13 @@ Adım 3 - İlk Dosya Oluşturma (Boş Repository):
 
 - Kullanıcı: "şimdi bunları githuba yükleyeceğim"
 - AI Açıklaması: GitHub web arayüzü üzerinden `index.html` dosyasını düzenleyip commit etme adımları ve alternatif Git komutları paylaşıldı.
+
+
+
+
+
+##  (11 Aralık 2026) - Arama, Filtreleme, Sıralama ve Stok Özellikleri
+
+* **Yapay Zekâdan İstenen:** Furkan Kundura projesine canlı arama kutusu, kategori/stok filtreleme, fiyata göre artan/azalan sıralama, dinamik stok takibi ve ürün detay/satın alma ekranı (modal) özelliklerinin eklenmesi; GitHub Issue, branch ve Pull Request yapısına uygun commit/push adımlarının oluşturulması.
+* **Yapay Zekânın Verdiği Cevap:** Mevcut koyu tema tasarımını koruyarak JavaScript dizi yapısı üzerinden çalışan canlı arama, kategori filtreleme, fiyat sıralama, stok düşümü yapan sepet fonksiyonu ve görsele tıklanınca açılan satın alma modalı kodları verildi.
+* **Kullanım Oranı:** Verilen HTML, CSS ve JavaScript kodlarının tamamı (%100) mevcut `index.html` yapısına entegre edilerek kullanıldı ve tarayıcıda test edildi.
